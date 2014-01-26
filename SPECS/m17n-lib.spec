@@ -1,6 +1,6 @@
 Name:    m17n-lib
 Version:  1.6.4
-Release:  8.1%{?dist}
+Release:  10%{?dist}
 Summary:  Multilingual text library
 
 Group:    System Environment/Libraries
@@ -96,6 +96,12 @@ find $RPM_BUILD_ROOT -name '*.la' -exec rm -f {} ';'
 %{_libdir}/libm17n-gui.so.*
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.6.4-10
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.6.4-9
+- Mass rebuild 2013-12-27
+
 * Fri Aug 30 2013 Parag Nemade <pnemade AT redhat DOT com> - 1.6.4-8.1
 - Resolves:rh#1002868 - m17n-lib-anthy fails to install because of missing dependencies
 
